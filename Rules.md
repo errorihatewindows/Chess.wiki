@@ -5,7 +5,7 @@ target is NOT your own                                                  -- trivi
 target is reachable by rules of given Piece                             -- where does this get checked?\
 for pawn, target must be empty / enemy piece for specific move type     -- probably decently easy after prev. rule is implemented\
 if not knight, path to target must be free                              -- where/how to check this\
-after a move, own king must not be check                                -- probably just a giant loop through all pieces\
+after a move, own king must not be check                                -- probably just a giant loop through all pieces
 
 extra rules:
 
