@@ -1,3 +1,5 @@
+Rules are checked on a board, with information already compiled in the Pieces classes
+
 a move is valid if all of the following criteria are met:
 
 Piece is your own                                                       -- trivial\
