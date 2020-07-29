@@ -9,6 +9,6 @@ after a move, own king must not be check                                -- proba
 
 extra rules:
 
-Casteling:    king can swap with rook on baseline (in some way)
-en passant:   pawns can capture pawns that moved 2 fields
+Casteling:    king can swap with rook on baseline (in some way)\
+en passant:   pawns can capture pawns that moved 2 fields\
 transforming: pawns that reach bottom row transform to diffrent piece
